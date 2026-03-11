@@ -1,0 +1,59 @@
+#include<iostream>
+using namespace std;
+
+class Animals
+{
+	protected:
+		string name;
+		string eats;
+		
+	public:
+	void eatsinfo(string name)
+	{
+		cout<<"----Base Class----"<<endl;
+		cout<<"Name of the animal is: "<<name;
+		cout<<endl;
+	}			
+		
+	
+};
+
+
+
+class birds:public Animals
+{
+	public:
+		
+	void eatsinfo(string name, string eats)
+	{
+		cout<<"\n----Bird Class----"<<endl;
+		cout<<"Name of the bird: "<<name<<endl;
+		cout<<"Food eaten are: "<<eats<<endl;	
+		
+	}	
+};
+
+class reptiles: public Animals
+{
+	public:
+	void eatsinfo(string name, string eats,string food)
+	{
+		cout<<"\n----Reptail Class----"<<endl;
+		cout<<"Name of the reptiles: "<<name<<endl;
+		cout<<"Food eaten are: "<<eats<<endl;
+		cout<<"Food eaten are: "<<food<<endl;
+	}	
+};
+
+int main()
+{
+	Animals a;
+    birds b;
+    reptiles r;
+
+    a.eatsinfo("Lion");
+    b.eatsinfo("Sparrow","Bajra");
+    r.eatsinfo("Snake","Rat","Egg");
+	
+	
+}
